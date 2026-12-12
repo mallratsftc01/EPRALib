@@ -173,3 +173,17 @@ to implement a modular autonomous using these storage classes.
 This README was written by Striker-909, the lead programmer of FTC 18387. 
 
 This README was last updated 5/19/2026, for version 1.7.0
+
+## Fork
+This is fork is coded by Max-Perry-Worm, a programmer of FTC team 18387. This fork is currently based off of EPRAlib version 1.7.0, and is for prototyping. All prototypes can be found in the prototypes folder. Updates to this library will be formatted as 
+``` groovy
+ForkMajor.ForkMinor.ForkPatch.EpraMajor.EpraMinor.EpraPatch
+```
+For example, Fork Version `1.42.7` and EPRA Version `2.6.4` the combined version would be `1.42.7.2.6.4`
+
+## Version 
+`1.2.0.1.7.0`
+Updated `12/12/26`
+
+
+
