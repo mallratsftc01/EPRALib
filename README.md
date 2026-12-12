@@ -1,6 +1,6 @@
 ## NOTICE
 
-This repository contains the public FTC SDK for the INTO THE DEEP (2024–2025) competition season.
+This repository contains the public FTC SDK for the BIOBUZZ (2025-2026) competition season.
 
 ## Welcome!
 This is the core library for FTC Team 18387, The Mallrats. We have worked hard to 
@@ -182,8 +182,9 @@ ForkMajor.ForkMinor.ForkPatch.EpraMajor.EpraMinor.EpraPatch
 For example, Fork Version `1.42.7` and EPRA Version `2.6.4` the combined version would be `1.42.7.2.6.4`
 
 ## Version 
-`1.2.0.1.7.0`
-Updated `12/12/26`
+`1.2.0.1.7.0`.  
+Updated `12/12/26`.
+Up to date with current EPRAlib
 
 
 
