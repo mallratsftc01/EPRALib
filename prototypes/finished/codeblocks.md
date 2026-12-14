@@ -225,19 +225,23 @@ State	Meaning
 `FINISHED`	Completed
 `FAILED`	Encountered an error
 You can also get all block states:
+``` groovy
+
 telemetry.addData("Blocks", blocks.getStates());
 telemetry.update();
+```
 
 
 10. Important things to remember
 - Don't have two blocks controlling the same motor at the same time. That can cause conflicting motor commands.
-- Always call blocks.close() when your OpMode ends.
-- Use context.sleep() instead of ordinary Thread.sleep() inside blocks so pause and stop requests can be handled.
+- Always call `blocks.close()` when your OpMode ends.
+- Use `context.sleep()` instead of ordinary `Thread.sleep()` inside blocks so pause and stop requests can be handled.
 - A pause only takes effect when the block reaches a checkpoint.
 - A stop resets execution, but it does not automatically undo hardware commands. Explicitly set motors to zero when appropriate
 
 11. How to add to library
 You must put codeblocks in this specific folder for full functionality, for example, for EPRAlib, it would be stored here:
+``` groovy
 ftclib/
 └── src/
     └── main/
@@ -248,3 +252,4 @@ ftclib/
                         └── ftclib/
                             └── concurrent/
                                 └── CodeBlockManager.java
+```
