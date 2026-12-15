@@ -1,6 +1,9 @@
 CodeBlocks added based off of javascript functions.
 Heres how to use them:
 
+Import CodeBlocks.
+`import com.epra.epralib.ftclib.concurrent.CodeBlockManager;`
+
 Creating your first CodeBlock
 First, create a manager:
 
