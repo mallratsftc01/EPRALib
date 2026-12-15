@@ -1,3 +1,6 @@
+## Worked Library
+See [This Repository](https://github.com/Max-Perry-Worm/EpraNew/tree/main) for the full completed and worked library with the new changes.
+
 ## NOTICE
 
 This repository contains the public FTC SDK for the BIOBUZZ (2025-2026) competition season.
