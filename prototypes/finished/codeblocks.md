@@ -218,15 +218,26 @@ CodeBlockManager.State state =
 ```
 
 
-Possible states:
-State	Meaning
+Possible states and their meanings:
 `DEFINED`	Created, not started
+
+
 `RUNNING`	Currently running
+
+
 `PAUSE_REQUESTED`	Waiting for a checkpoint to pause
+
+
 `PAUSED`	Paused
+
 `STOPPED`	Stopped and reset
+
+
 `FINISHED`	Completed
+
 `FAILED`	Encountered an error
+
+
 You can also get all block states:
 ``` groovy
 
