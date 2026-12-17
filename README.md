@@ -185,8 +185,8 @@ ForkMajor.ForkMinor.ForkPatch.EpraMajor.EpraMinor.EpraPatch
 For example, Fork Version `1.42.7` and EPRA Version `2.6.4` the combined version would be `1.42.7.2.6.4`
 
 ## Version 
-`2.0.0.1.7.0`.  
-Updated `12/15/26`.
+`3.0.1.1.7.0`.  
+Updated `12/17/26`.
 Up to date with current EPRAlib
 
 
