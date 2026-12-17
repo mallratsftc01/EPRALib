@@ -147,3 +147,6 @@ The simplest and safest integration is to copy the three complete updated Java f
 - The current implementation uses a fixed correction formula in `MotorController.updateAutoAdjust`; it does not expose tunable PID coefficients for AutoAdjust.
 - The code assumes the encoder velocity sign is consistent with the direction in which the motor is expected to run.
 - Test with the robot safely supported and the motor mechanism clear before using it on a robot. Verify that the chosen base power and correction behavior are appropriate for the mechanism.
+
+  # Patch
+  Cannot fix the issue of true false autoadjust. **do not* set a motor autoadjust to both true and false. I till brick your code.
